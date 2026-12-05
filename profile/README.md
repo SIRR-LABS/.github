@@ -86,9 +86,9 @@ This GitHub organization publishes its public profile, portfolio directory, engi
 
 | Public software | Description | Status |
 |---|---|---|
-| [SIRR WEB AUDIT](https://github.com/SIRR-LABS/sirr-web-audit) | Read-only website inspection plus offline evidence integrity, before/after regression analysis, configurable policy gates and HTML/JSON reports. | v0.2.0 development build · MIT |
+| [SIRR WEB AUDIT](https://github.com/SIRR-LABS/sirr-web-audit) | Read-only website inspection, evidence integrity, regression analysis, policy gates and persistent SQLite observation history. | v0.3.0 development build · MIT |
 
-The software is independently developed for public distribution. The development build has passed 30 offline unit tests; live integration testing and independent security review remain outstanding.
+The software is independently developed for public distribution. The development build has passed 45 offline unit and database tests; live integration testing and independent security review remain outstanding.
 
 Proprietary systems, confidential research and private infrastructure remain outside our public repositories.
 
