@@ -41,8 +41,24 @@ SIRR LABS offers specialized engineering services for businesses, organizations 
 - Website security hardening
 - Search visibility and discoverability engineering
 
-Explore our services:
-https://sirr.network/services
+[Explore our commercial services](https://sirr.network/services) · [Directory of all 18 specialized services](https://github.com/SIRR-LABS/.github/blob/main/SERVICES.md)
+
+## Public Research & Development Portfolio
+
+Eleven programs are listed in our public research portfolio:
+
+| Program | Program |
+|---|---|
+| [SHQSAT](https://sirr.network/programs/shqsat) | [PLATOK](https://sirr.network/programs/platok) |
+| [PROSPECTUM](https://sirr.network/programs/prospectum) | [SIRR MEDIA INTELLIGENCE](https://sirr.network/programs/media-intelligence) |
+| [TRADIA](https://sirr.network/programs/tradia) | [MICSOK](https://sirr.network/programs/micsok) |
+| [LACONIA](https://sirr.network/programs/laconia) | [KRUJA](https://sirr.network/programs/kruja) |
+| [AMR](https://sirr.network/programs/amr) | [LINKESTLAB](https://sirr.network/programs/linkestlab) |
+| [SIRR TOWER](https://sirr.network/programs/sirr-tower) | [Complete program directory](https://github.com/SIRR-LABS/.github/blob/main/PORTFOLIO.md) |
+
+Programs are at different stages of research and development; listings do not imply released products or deployed capabilities.
+
+[View the full public portfolio](https://sirr.network/)
 
 ## Engineering Research
 
@@ -66,9 +82,16 @@ An engineering case study exploring automated URL discovery, validation, change 
 
 ## Public Repositories
 
-This GitHub organization hosts selected public engineering resources, technical documentation and software utilities.
+This GitHub organization currently publishes its public profile, portfolio directory and engineering documentation. Selected software utilities may be published separately when ready.
 
 Proprietary systems, confidential research and private infrastructure remain outside our public repositories.
+
+## Public Documentation
+
+- [Portfolio directory](https://github.com/SIRR-LABS/.github/blob/main/PORTFOLIO.md)
+- [Engineering services](https://github.com/SIRR-LABS/.github/blob/main/SERVICES.md)
+- [Responsible disclosure](https://github.com/SIRR-LABS/.github/blob/main/SECURITY.md)
+- [Documentation contributions](https://github.com/SIRR-LABS/.github/blob/main/CONTRIBUTING.md)
 
 ## Contact & Collaboration
 
