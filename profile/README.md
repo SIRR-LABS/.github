@@ -82,7 +82,13 @@ An engineering case study exploring automated URL discovery, validation, change 
 
 ## Public Repositories
 
-This GitHub organization currently publishes its public profile, portfolio directory and engineering documentation. Selected software utilities may be published separately when ready.
+This GitHub organization publishes its public profile, portfolio directory, engineering documentation and selected standalone software.
+
+| Public software | Description | Status |
+|---|---|---|
+| [SIRR WEB AUDIT](https://github.com/SIRR-LABS/sirr-web-audit) | Python CLI for read-only HTTP security header, SEO metadata, structured data, robots.txt and sitemap inspection; JSON and HTML reports. | v0.1.0 development build · MIT |
+
+The software is independently developed for public distribution. The initial build has passed offline unit tests; live integration testing and independent security review remain outstanding.
 
 Proprietary systems, confidential research and private infrastructure remain outside our public repositories.
 
